@@ -121,7 +121,6 @@ A sequence diagram is a type of intera jon diagram because it describes how- and
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
-<img width="1437" height="821" alt="image" src="https://github.com/user-attachments/assets/f7e6a1ce-7f78-41d2-96cb-c4967d817579" />
 
 
 
