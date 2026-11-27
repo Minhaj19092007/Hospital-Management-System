@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230171
+# Name: Minhaj Ahamed J
+# Date: 26-11-2026
 
 
 # AIM:
@@ -65,6 +65,8 @@ Create detailed charts that…
 
 
 
+<img width="882" height="662" alt="Screenshot 2026-11-27 145303" src="https://github.com/user-attachments/assets/81bced6c-5ace-4cb7-802a-4e7b99adec86" />
+
 
 
 
@@ -75,6 +77,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1032" height="718" alt="image" src="https://github.com/user-attachments/assets/df014a6a-2baf-4ffe-97a6-e103a03e8b10" />
 
 
 
@@ -107,6 +110,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1252" height="950" alt="Hospital Activity" src="https://github.com/user-attachments/assets/e1573bb2-143a-4aa0-86fa-e75759154582" />
 
 
 
@@ -116,6 +120,8 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+<img width="1437" height="821" alt="image" src="https://github.com/user-attachments/assets/f7e6a1ce-7f78-41d2-96cb-c4967d817579" />
 
 
 
@@ -130,7 +136,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
-
+<img width="1437" height="821" alt="image" src="https://github.com/user-attachments/assets/f7e6a1ce-7f78-41d2-96cb-c4967d817579" />
 
 
 
